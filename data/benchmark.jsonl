@@ -1,0 +1,36 @@
+{"id": 0, "group": "price-us", "query": "How much does standard storage cost in the US region?"}
+{"id": 1, "group": "price-us", "query": "What's the per-GB monthly price for standard storage in the US?"}
+{"id": 2, "group": "price-us", "query": "US region standard storage price?"}
+{"id": 3, "group": "price-eu", "query": "How much does standard storage cost in the EU region?"}
+{"id": 4, "group": "price-eu", "query": "What is the monthly price per GB for standard storage in Europe?"}
+{"id": 5, "group": "price-apac", "query": "How much is standard storage in APAC?"}
+{"id": 6, "group": "archive-min", "query": "What is the minimum storage duration for archive storage?"}
+{"id": 7, "group": "archive-min", "query": "How long do objects have to stay in archive storage?"}
+{"id": 8, "group": "ingress", "query": "Is uploading data free?"}
+{"id": 9, "group": "ingress", "query": "Do you charge for ingress?"}
+{"id": 10, "group": "free-tier", "query": "What does the free tier include?"}
+{"id": 11, "group": "free-tier", "query": "What do new accounts get for free?"}
+{"id": 12, "group": "business-price", "query": "How much is the Business plan?"}
+{"id": 13, "group": "business-price", "query": "What's the monthly cost of the Business plan?"}
+{"id": 14, "group": "tls", "query": "Which TLS versions are supported?"}
+{"id": 15, "group": "tls", "query": "What TLS version is required for data in transit?"}
+{"id": 16, "group": "key-rotate", "query": "How often should API keys be rotated?"}
+{"id": 17, "group": "key-rotate", "query": "What is the recommended API key rotation period?"}
+{"id": 18, "group": "hipaa", "query": "Which plan supports HIPAA?"}
+{"id": 19, "group": "rate-starter", "query": "What is the rate limit for Starter accounts?"}
+{"id": 20, "group": "rate-starter", "query": "How many requests per second can a Starter account make?"}
+{"id": 21, "group": "rate-business", "query": "What is the rate limit for Business accounts?"}
+{"id": 22, "group": "put-max", "query": "What's the maximum size of a single PUT upload?"}
+{"id": 23, "group": "put-max", "query": "How big can an object be with a single PUT?"}
+{"id": 24, "group": "webhook-retry", "query": "How many times are webhooks retried?"}
+{"id": 25, "group": "durability", "query": "What durability does standard storage have?"}
+{"id": 26, "group": "status", "query": "Where can I see the service status?"}
+{"id": 27, "group": "hard-1", "query": "Compare the Business and Enterprise plans: what are the differences in SLA, support response times and security features?"}
+{"id": 28, "group": "hard-2", "query": "Why might a company in Germany choose the EU region, and how does its price compare to the US region?"}
+{"id": 29, "group": "hard-3", "query": "Explain how I should upload a 50 GB file and what happens if the upload is interrupted and never completed."}
+{"id": 30, "group": "hard-4", "query": "If my uptime was 97% last month on the Business plan, what credit do I get and how do I claim it?"}
+{"id": 31, "group": "hard-5", "query": "What are the trade-offs of enabling bucket versioning and object lock together?"}
+{"id": 32, "group": "hard-6", "query": "Estimate the monthly cost of storing 2 TB of standard storage in the US and downloading 1 TB to the internet."}
+{"id": 33, "group": "hard-7", "query": "Walk me through a lifecycle strategy for log files that minimizes cost while keeping them for a year."}
+{"id": 34, "group": "hard-1", "query": "Compare the Business and Enterprise plans: what are the differences in SLA, support response times, and security features?"}
+{"id": 35, "group": "hard-6", "query": "Estimate the monthly cost for 2 TB of US standard storage plus 1 TB of internet egress."}

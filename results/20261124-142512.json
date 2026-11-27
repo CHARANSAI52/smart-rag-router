@@ -1,0 +1,38 @@
+{
+  "baseline": {
+    "requests": 36,
+    "cache_hit_rate": 0.0,
+    "small_share_of_misses": 0.0,
+    "escalation_rate": 0.0,
+    "total_cost_usd": 0.081317,
+    "baseline_cost_usd": 0.081317,
+    "savings_pct": 0.0,
+    "cost_per_1k_usd": 2.2588,
+    "p50_latency_ms": 19042.8,
+    "p95_latency_ms": 33735.0
+  },
+  "smart": {
+    "requests": 36,
+    "cache_hit_rate": 0.056,
+    "small_share_of_misses": 0.735,
+    "escalation_rate": 0.029,
+    "total_cost_usd": 0.028275,
+    "baseline_cost_usd": 0.081055,
+    "savings_pct": 65.1,
+    "cost_per_1k_usd": 0.7854,
+    "p50_latency_ms": 8341.4,
+    "p95_latency_ms": 17709.1
+  },
+  "quality": {
+    "agreement_with_baseline": 0.972,
+    "cache_false_hit_rate": 0.0,
+    "small_model_agreement": 0.96,
+    "failures": [
+      {
+        "query": "Do you charge for ingress?",
+        "tier": "small",
+        "pass": false
+      }
+    ]
+  }
+}
